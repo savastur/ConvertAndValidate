@@ -1,5 +1,8 @@
 ﻿using System.Linq.Expressions;
-
+//Sturm Savage
+//RCET2265
+//Spring Semester 2026
+//https://github.com/savastur/ConvertAndValidate.git
 namespace ConvertAndValidate
 {
     internal class Program
